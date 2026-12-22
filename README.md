@@ -63,5 +63,15 @@ Sorted by **Company Size (Revenue / Valuation)** descending:
 
 ---
 
+## 💖 Support
+
+Thank you for visiting **Awesome Employee Engagement**! 🙏 If you found this list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** it to customize for your team
+- 📢 **Sharing** it with your HR, People Ops, and engineering communities
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
+
+---
+
 ## ⭐ Star History
 [![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Employee-Engagement&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Employee-Engagement&type=date&legend=top-left)
